@@ -1,0 +1,42 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "Html2Axaml.Core/1.0.0": {
+        "dependencies": {
+          "AngleSharp": "1.11.0"
+        },
+        "runtime": {
+          "Html2Axaml.Core.dll": {}
+        }
+      },
+      "AngleSharp/1.11.0": {
+        "runtime": {
+          "lib/net10.0/AngleSharp.dll": {
+            "assemblyVersion": "1.11.0.0",
+            "fileVersion": "1.11.0.0",
+            "localPath": "AngleSharp.dll"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Html2Axaml.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "AngleSharp/1.11.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-1wEWfvt74q9RNAgWYLC9lfS1rT/CNfFw2rvjLJTaZEKRJ3qf35iTbwjH15VTQDwv48CjekHQIcVbxuD/GSiWcQ==",
+      "path": "anglesharp/1.11.0",
+      "hashPath": "anglesharp.1.11.0.nupkg.sha512"
+    }
+  }
+}

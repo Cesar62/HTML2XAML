@@ -1,0 +1,13 @@
+/home/cesargonzalez/Documentos/HTML2AXAML/Html2Axaml.Core/bin/Debug/net11.0/Html2Axaml.Core.deps.json
+/home/cesargonzalez/Documentos/HTML2AXAML/Html2Axaml.Core/bin/Debug/net11.0/Html2Axaml.Core.dll
+/home/cesargonzalez/Documentos/HTML2AXAML/Html2Axaml.Core/bin/Debug/net11.0/Html2Axaml.Core.pdb
+/home/cesargonzalez/Documentos/HTML2AXAML/Html2Axaml.Core/obj/Debug/net11.0/Html2Axaml.Core.csproj.AssemblyReference.cache
+/home/cesargonzalez/Documentos/HTML2AXAML/Html2Axaml.Core/obj/Debug/net11.0/Html2Axaml.Core.GeneratedMSBuildEditorConfig.editorconfig
+/home/cesargonzalez/Documentos/HTML2AXAML/Html2Axaml.Core/obj/Debug/net11.0/Html2Axaml.Core.AssemblyInfoInputs.cache
+/home/cesargonzalez/Documentos/HTML2AXAML/Html2Axaml.Core/obj/Debug/net11.0/Html2Axaml.Core.AssemblyInfo.cs
+/home/cesargonzalez/Documentos/HTML2AXAML/Html2Axaml.Core/obj/Debug/net11.0/Html2Axaml.Core.csproj.CoreCompileInputs.cache
+/home/cesargonzalez/Documentos/HTML2AXAML/Html2Axaml.Core/obj/Debug/net11.0/Html2Axaml.Core.dll
+/home/cesargonzalez/Documentos/HTML2AXAML/Html2Axaml.Core/obj/Debug/net11.0/refint/Html2Axaml.Core.dll
+/home/cesargonzalez/Documentos/HTML2AXAML/Html2Axaml.Core/obj/Debug/net11.0/Html2Axaml.Core.pdb
+/home/cesargonzalez/Documentos/HTML2AXAML/Html2Axaml.Core/obj/Debug/net11.0/ref/Html2Axaml.Core.dll
+/home/cesargonzalez/Documentos/HTML2AXAML/Html2Axaml.Core/obj/Debug/net11.0/Html2Axa.ADD856E3.Up2Date

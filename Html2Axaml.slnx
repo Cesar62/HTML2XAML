@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Html2Axaml.Cli/Html2Axaml.Cli.csproj" />
+  <Project Path="Html2Axaml.Core/Html2Axaml.Core.csproj" />
+  <Project Path="Html2Axaml.Preview/Html2Axaml.Preview.csproj" />
+</Solution>
